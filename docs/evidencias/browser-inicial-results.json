@@ -1,0 +1,20 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "transport": "Puente de pruebas HTTP local",
+  "checks": [
+    "Catálogo sin desbordamiento a 360px",
+    "Catálogo sin desbordamiento a 768px",
+    "Catálogo sin desbordamiento a 1366px",
+    "Filtros combinados",
+    "Login contextual y retorno al producto",
+    "Solicitud persistida y referencia emitida",
+    "Productor acepta; respuesta definitiva",
+    "Publicación real con imagen",
+    "Edición de publicación",
+    "Retiro de publicación",
+    "Consumidor consulta estado aceptado tras nueva sesión",
+    "Sin excepciones JavaScript en el recorrido"
+  ],
+  "count": 12,
+  "note": "Pruebas automatizadas; no son sesiones con usuarios."
+}
