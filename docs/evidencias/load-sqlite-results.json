@@ -1,0 +1,36 @@
+{
+  "database": "sqlite",
+  "python": "3.13.5",
+  "machine": "x86_64",
+  "clients": 20,
+  "products": 500,
+  "seconds_requested": 300,
+  "seconds_elapsed": 300.33,
+  "workload": "20 sesiones independientes; GET catálogo completo y GET solicitudes propias (lectura), sin uploads/WhatsApp; HTTP real en localhost, 1 worker; incluye decodificación JSON",
+  "integrity": {
+    "parallel_confirmations": 20,
+    "unique_request_ids": 1,
+    "parallel_responses": 20,
+    "accepted_responses": 1,
+    "blocked_responses": 19
+  },
+  "metrics": {
+    "catalogo": {
+      "count": 6008,
+      "p95_ms": 1365.29,
+      "median_ms": 866.6,
+      "max_ms": 2051.37
+    },
+    "solicitudes": {
+      "count": 6002,
+      "p95_ms": 406.17,
+      "median_ms": 141.95,
+      "max_ms": 1118.05
+    }
+  },
+  "error_count": 0,
+  "errors": [],
+  "p95_target_ms": 2000,
+  "target_pass": true,
+  "rnf02_full_duration": true
+}
